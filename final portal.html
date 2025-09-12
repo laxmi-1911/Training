@@ -1,0 +1,275 @@
+<html>
+<head>
+<title>EDUCATION PORTAL</title>
+
+<script>
+alert("WELCOME TO THIS PORTAL..!!");
+</script>
+
+<style>
+
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+    }
+
+    
+    .top-bar {
+      background: #0b2a4a;
+      color: white;
+      padding: 6px 20px;
+      display: flex;
+      justify-content: flex-end;
+      font-size: 14px;
+    }
+    .top-bar a {
+      color: white;
+      text-decoration: none;
+      margin-left: 15px;
+    }
+
+   
+    .header {
+      text-align: center;
+      padding: 10px;
+      border-bottom: 1px solid #ddd;
+    }
+    .header img {
+      height: 80px;
+      vertical-align: middle;
+    }
+    .header h1 {
+      margin: 0;
+      font-size: 26px;
+    }
+    .header p {
+      margin: 3px 0;
+      font-size: 14px;
+      color: #555;
+    }
+
+    
+    .navbar {
+      background: #003366;
+      overflow: hidden;
+      display: flex;
+      align-items: center;
+      padding: 0 20px;
+    }
+    .navbar a {
+      color: white;
+      padding: 14px 16px;
+      text-decoration: none;
+      display: block;
+    }
+    .navbar a:hover {
+      background: #005599;
+    }
+    .dropdown {
+      position: relative;
+    }
+    .dropdown-content {
+      display: none;
+      position: absolute;
+      background: #f9f9f9;
+      min-width: 180px;
+      z-index: 1;
+    }
+    .dropdown-content a {
+      color: black;
+      padding: 10px 14px;
+      display: block;
+      text-decoration: none;
+    }
+    .dropdown-content a:hover {
+      background: #ddd;
+    }
+    .dropdown:hover .dropdown-content {
+      display: block;
+    }
+
+    
+    .side-tab {
+      position: fixed;
+      top: 40%;
+      left: 0;
+      background: #2c3e50;
+      color: white;
+      padding: 10px;
+      writing-mode: vertical-rl;
+      text-orientation: mixed;
+      font-size: 14px;
+      border-radius: 0 5px 5px 0;
+    }
+    .side-tab.right {
+      left: auto;
+      right: 0;
+      background: #8e44ad;
+      border-radius: 5px 0 0 5px;
+    }
+
+   
+    .hero {
+      width:100%;
+      text-align: center;
+
+     }
+    #hero-img {
+      width: 100%;
+      border-radius: 6px;
+      height:600px;
+    }
+
+    
+    .footer {
+      background: #b30000;
+      color: white;
+      padding: 8px;
+      text-align: center;
+      font-size: 14px;
+    }
+
+.container{
+dispaly:flex;
+flex-direction: row; 
+align-items : center;
+justify-content: center;
+height: 350px;
+background: #27C2F5;
+cursor: pointer;
+}
+.box{
+  background-position: center;
+background: #FAF38F;
+color: black;
+padding: 6px;
+border-radius: 5px;
+margin-top: 5px;
+margin-bottom: 5px;
+width: 94%;
+text-align: center;
+align-items: center;
+align-content: center;
+}
+
+.box img {
+  width: 40px;
+  height: 40px;
+  object-fit: contain;
+}
+
+</style>
+</head>
+
+
+<body>
+
+<!-- Top Bar -->
+<div class="top-bar">
+<a href="#">RTI</a>
+<a href="#">IQAC</a>
+<a href="#">Alumni</a>
+<a href="#">GIFT Mobile App</a>
+<a href="#">YouTube</a>
+<a href="#">Academic Record Verification</a>
+<a href="#">Collaborations</a>
+</div>
+
+<!-- Header -->
+<div class="header">
+<div class="box1 block"></div>
+
+<img src="logo.webp" alt="LOGO" width=100px== height=100px>
+<h1>GIFT</h1>
+<h3>Global Institute Of Future Technology</h3>
+<h5>(State Technological University of M.P.)</h5>
+<h6 font-color=red>An ISO 9001:2015 Certified Organisation</h6>
+<br>
+<hr></hr>
+
+<!-- Navbar -->
+<div class="navbar">
+<a href="2education.html">Home</a>
+<div class="dropdown">
+<a href="#">The University</a>
+<div class="dropdown-content">
+<a href="#">About</a>
+<a href="#">Administration</a>
+<a href="#">Departments</a>
+</div>
+</div>
+<div class="dropdown">
+<a href="#">Academics</a>
+<div class="dropdown-content">
+<a href="#">Programs</a>
+<a href="#">Courses</a>
+</div>
+</div>
+<div class="dropdown">
+<a href="#">Admissions</a>
+<div class="dropdown-content">
+<a href="#">UG</a>
+<a href="#">PG</a>
+</div>
+</div>
+<div class="dropdown">
+<a href="#">Student's Life</a>
+<div class="dropdown-content">
+<a href="#">Clubs</a>
+<a href="#">Events</a>
+</div>
+</div>
+<div class="dropdown">
+<a href="#">Governance</a>
+<div class="dropdown-content">
+<a href="#">Policies</a>
+<a href="#">Committees</a>
+</div>
+</div>
+<div class="dropdown">
+<a href="#">Research & Innovation</a>
+<div class="dropdown-content">
+<a href="#">Projects</a>
+<a href="#">Patents</a>
+</div>
+</div>
+<div class="dropdown">
+<a href="#">Affiliated Institutions</a>
+</div>
+<a href="#">Contact Us</a>
+</div>
+
+<!-- Side Tabs -->
+<div class="side-tab">Student Admitted in 2024</div>
+<div class="side-tab right">DIARY / CALENDAR 2025</div>
+
+<!-- Hero Image -->
+<div class="hero">
+<img src="uni.jpeg" alt="University Group Photo" id="hero-img" width="240px" height="240px">
+</div>
+
+<!-- Footer -->
+<div class="footer">
+Help Line No. : 0755-xxxxxxx | Help & Support: guptalaxmi@gmail.com
+</div>
+
+<div class="container" align="center">
+
+<div class="box"><img src="https://tse4.mm.bing.net/th/id/OIP.f8JrLhVkJ-nPrYnw5V8ErAHaH_?pid=Api&P=0&h=220"> Apply for Degree</div>
+
+<div class="box"><img src="library.jpeg"> NAAC Portal</div>
+
+<div class="box"><img src="logo1.webp"> Career Portal</div>
+
+<div class="box"><img src="library.jpeg"> Process for Degree</div>
+
+<div class="box"><img src="logo1.webp"> Process for Name Correction</div>
+
+<div class="box"><img src="star.jpeg"><a href="https://en.wikipedia.org/wiki/Information"> Other Information</a></div>
+</div>
+
+<h3 align="left"><b>GIFT University</b></h3>
+<p align="justify">A national university is generally a university created or run by a national state but at the same time represents a state autonomic institution which functions as a completely independent body inside of the same state. Some national universities are closely associated with national cultural, religious or political aspirations, for instance the National University of Ireland, which formed partly from the Catholic University of Ireland which was created almost immediately and specifically in answer to the non-denominational universities which had been set up in Ireland in 1850. In the years leading up to the Easter Rising, and in no small part a result of the Gaelic Romantic revivalists, the NUI collected a large amount of information on the Irish language and Irish culture.</p>
+</div>
+</body>
+</html>
